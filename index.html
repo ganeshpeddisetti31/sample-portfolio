@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Ganesh — Portfolio</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<a class="logo" href="#">Ganesh</a>
+			<nav class="nav" id="nav">
+				<a href="#about">About</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Contact</a>
+			</nav>
+			<button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<div class="hero-copy">
+					<h1>Hi, I'm Ganesh.</h1>
+					<p class="lead">Frontend developer building accessible, responsive web apps with clean design.</p>
+					<p>
+						<a class="btn" href="#projects">See my work</a>
+						<a class="btn btn-outline" href="#contact">Contact me</a>
+					</p>
+				</div>
+				<div class="hero-photo" aria-hidden="true">
+					<div class="photo-circle">G</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about">
+			<div class="container">
+				<h2>About me</h2>
+				<p>I create polished web interfaces with a focus on usability, performance, and maintainability. I enjoy turning designs into pixel-perfect, responsive pages using modern HTML and CSS.</p>
+				<ul class="skill-list">
+					<li>HTML &amp; CSS</li>
+					<li>Responsive Design</li>
+					<li>Accessibility</li>
+					<li>JavaScript</li>
+				</ul>
+			</div>
+		</section>
+
+		<section id="projects" class="projects">
+			<div class="container">
+				<h2>Projects</h2>
+				<div class="grid">
+					<article class="card">
+						<div class="card-body">
+							<h3>Project One</h3>
+							<p>Small description of a project — responsive layout, animations, and a focus on performance.</p>
+							<p><a class="link" href="#">View project</a></p>
+						</div>
+					</article>
+					<article class="card">
+						<div class="card-body">
+							<h3>Project Two</h3>
+							<p>Another project — demonstrates component-based CSS and reuse across pages.</p>
+							<p><a class="link" href="#">View project</a></p>
+						</div>
+					</article>
+					<article class="card">
+						<div class="card-body">
+							<h3>Project Three</h3>
+							<p>A sample app with accessible controls and keyboard support.</p>
+							<p><a class="link" href="#">View project</a></p>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="contact">
+			<div class="container">
+				<h2>Contact</h2>
+				<p>If you'd like to work together, send a message or email me at <a href="mailto:you@example.com">you@example.com</a>.</p>
+				<form class="contact-form" action="mailto:you@example.com" method="post" enctype="text/plain">
+					<label>
+						Name
+						<input type="text" name="name" required>
+					</label>
+					<label>
+						Message
+						<textarea name="message" rows="4" required></textarea>
+					</label>
+					<button class="btn" type="submit">Send</button>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Ganesh — Built with HTML &amp; CSS</p>
+		</div>
+	</footer>
+
+	<script>
+		// small helper: current year
+		document.getElementById('year').textContent = new Date().getFullYear();
+
+		// nav toggle for small screens
+		const nav = document.getElementById('nav');
+		const navToggle = document.getElementById('navToggle');
+		navToggle.addEventListener('click', () => {
+			nav.classList.toggle('open');
+		});
+	</script>
+</body>
+</html>
